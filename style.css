@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 20px;
+}
+.anchr{
+    display: flex;
+}
+.navbar{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    background-color: #0d6efd;
+}
+.anc{
+    text-decoration: none;
+    margin-left: 20px;
+    color: white;
+    font-size: 18px;
+}
+#ancft{
+    color: #02e372;
+}
+#anch:hover{
+    color: #02e372;
+}
+.main-content{
+    display: grid;
+    grid-template-columns: 1fr 0;
+    background-color: #ffffff;
+    height: 18cm;
+}
+.welc{
+    padding: 40px;
+}
+.wlx{
+    color: #03aa57;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.para{
+    font-size: 18px;
+    padding: 13px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.side-ima{
+    float: right;
+    width: 300px;
+    height: 300px;
+    margin: 20px 0 30px 20px;
+}
+.exh{
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    padding: 20px;
+}
+.exp{
+    background-color:#74e3a4;
+    height: 120vh;
+}
+.cop{
+    color: white;
+    padding-top: 30px;
+    text-align: center;
+}
+.card{
+    background-color: #ffffff;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0px 0px 3px 0px black;
+    transition: transform 0.3 ease;
+    padding: 20px;
+    margin: 20px;
+}
+.cards{
+    background-color: #ffffff;
+    border-radius: 12px;
+    width: 250px;
+    height: 220px;
+    box-shadow: 0px 0px 3px 0px black;
+    transition: transform 0.3 ease;
+    padding: 20px;
+    margin: 20px;
+}
+.em{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.emmc{
+    text-align: center;
+    color: #0769fd;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cs{
+    text-align: center;
+    color: #085b0c;
+    font-family:fantasy;
+}
+.net{
+    text-align: center;
+    color: #0769fd;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.netw{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.fla{
+    text-align: center;
+    color: #0769fd;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.flas{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.cpu{
+    text-align: center;
+    color: #0769fd;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cp{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.spe{
+    text-align: center;
+    color: #0769fd;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.spea{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.dis{
+    text-align: center;
+    color: #0769fd;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.di{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.br{
+    text-align: center;
+    color: #10a517;
+    font-size: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.brand{
+    background-color: #f0f6ff;
+    height: 100vh;
+}
+.main-card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.mncrd{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: 40px;
+}
+.br{
+    padding: 20px;
+}
+.chos{
+    text-align: center;
+    padding: 20px;
+}
+.why{
+    background-color:#81f9b5;
+    padding: 25px;
+}
+.whycrd{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.main-cuscr{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 30px;
+}
+.whycard{
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 2px 0px black;
+    text-align: center;
+    transition: transform 0.3s ease;
+    height: 15vh;
+}
+.cus{
+    text-align: center;
+}
+.cusrt{
+    padding: 20px;
+    height: 100vh;
+}
+.curev{
+    width: 120px;
+}
+.cuscr{
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 2px 0px black;
+    transition: transform 0.3s ease;
+    width: 40vh;
+}
+.loc{
+    background-color: #0f2027;
+    padding: 20px;
+}
+.tam{
+    color: #ffffff;
+    text-align: center;
+}
+.tampr{
+    color: #ffffff;
+    text-align: center;
+}
+.lcpr{
+    color: #ffffff;
+    padding-top: 20px;
+    text-align: center;
+}
+.cnt{
+    color: #ffffff;
+    text-align: center;
+}
+.card:hover{
+  transform: translateY(-5px);
+  cursor: pointer;
+  box-shadow: 0px 0px 5px 0px black;
+}
+.cards:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 0px 0px 5px 0px black;
+}
+.whycard:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 0px 0px 5px 0px black;
+}
+.cuscr:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+    box-shadow: 0px 0px 5px 0px black;
+}
